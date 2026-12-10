@@ -1,6 +1,6 @@
 {
-  "next_id": 16,
-  "offset": 357028924,
+  "next_id": 17,
+  "offset": 357028925,
   "positions": [
     {
       "entry": 4170.82,
@@ -73,6 +73,15 @@
       "sl": 3987.47,
       "symbol": "XAUUSD",
       "tp": 4083.71
+    },
+    {
+      "entry": 3751.85,
+      "id": 16,
+      "near": 5.099999999999909,
+      "side": "BUY",
+      "sl": 3746.75,
+      "symbol": "XAUUSD",
+      "tp": 3769.58
     }
   ],
   "states": {
@@ -91,6 +100,10 @@
     "14": {
       "side": -1,
       "stage": "done"
+    },
+    "16": {
+      "side": null,
+      "stage": "waiting"
     },
     "4": {
       "side": -1,
