@@ -102,8 +102,8 @@
       "stage": "done"
     },
     "16": {
-      "side": 1,
-      "stage": "waiting"
+      "side": -1,
+      "stage": "done"
     },
     "4": {
       "side": -1,
